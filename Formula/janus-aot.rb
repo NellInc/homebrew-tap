@@ -1,20 +1,20 @@
 class JanusAot < Formula
   desc "Clean-room universal AOT kernel driver, firmware, and userland binary recompiler"
   homepage "https://janusrecomp.org"
-  version "1.4.0"
+  version "1.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/NellInc/janus-aot/releases/download/v1.4.0/janus-aot-macos-arm64", using: :nounzip
-      sha256 "9de2fd9668bc61a494157b0c2ac41dee2c8952e8e98f641e91d5d466007be9a9"
+      url "https://github.com/NellInc/janus-aot/releases/download/v1.5.0/janus-aot-macos-arm64", using: :nounzip
+      sha256 "901aa8f17648e9d878a2cc280b24b62ae196f4697be845330e1271321bda2c12"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/NellInc/janus-aot/releases/download/v1.4.0/janus-aot-linux-x86_64", using: :nounzip
-      sha256 "c36b2560c7385a29b8f1ed688f1e4ddc4475359213133f3e448c0fa8ab15b556"
+      url "https://github.com/NellInc/janus-aot/releases/download/v1.5.0/janus-aot-linux-x86_64", using: :nounzip
+      sha256 "735a149c5d31599ed6d454eae679113f7411c7f4a7dc672168de78d0e381d8b3"
     end
   end
 
